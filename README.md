@@ -11,13 +11,13 @@ Handles server record limitations by making paged requests automatically.
 ## Installation
 
 ```sh
-npm install @cityssm/esri-mapserver-layer-download
+npm install @cityssm/esri-mapserver-layer-dl
 ```
 
 ## Usage
 
 ```javascript
-import downloadLayer from '@cityssm/esri-mapserver-layer-download'
+import downloadLayer from '@cityssm/esri-mapserver-layer-dl'
 
 const response = await downloadLayer('https://gis.example.com/MapServer/0', {
   where: "streetName = 'QUEEN STREET'"
