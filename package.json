@@ -1,0 +1,39 @@
+{
+  "name": "@cityssm/esri-mapserver-layer-download",
+  "version": "0.1.0",
+  "description": "A quick and easy way to download data for a GIS layer on an ESRI MapServer.",
+  "keywords": [
+    "esri",
+    "gis",
+    "mapserver"
+  ],
+  "homepage": "https://github.com/cityssm/esri-mapserver-layer-download#readme",
+  "bugs": {
+    "url": "https://github.com/cityssm/esri-mapserver-layer-download/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cityssm/esri-mapserver-layer-download.git"
+  },
+  "license": "MIT",
+  "author": "The Corporation of the City of Sault Ste. Marie",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./debug": "./debug.config.js"
+  },
+  "scripts": {
+    "coverage": "c8 --reporter=lcov --reporter=text --reporter=text-summary node --test",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@esri/arcgis-rest-request": "^4.7.3",
+    "debug": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/debug": "^4.1.12",
+    "@types/node": "^24.10.1",
+    "eslint-config-cityssm": "^34.1.0",
+    "prettier-config-cityssm": "^1.0.0"
+  }
+}
